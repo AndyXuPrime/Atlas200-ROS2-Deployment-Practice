@@ -1,0 +1,31 @@
+# Copy this file to a local untracked config and update values during each experiment.
+
+experiment_name: atlas_ros2_grasp_demo
+date: YYYY-MM-DD
+operator: your_name
+board_ip: 192.168.137.100
+pc_camera_base_url: http://192.168.137.101:5000
+
+model:
+  name: yolov5s_bs1.om
+  labels_file: unknown
+
+paths:
+  notebook_dir: /home/HwHiAiUser/samples/notebooks
+  ros_project_root: /home/HwHiAiUser/E2ESamples/src/E2E-Sample/ros2_robot_arm
+  ros_workspace_setup: /home/HwHiAiUser/E2ESamples/src/E2E-Sample/ros2_robot_arm/ros2_ws/install/setup.bash
+
+offsets:
+  x_offset: 0.01
+  y_offset: 0.016
+
+poses:
+  back_position: [88, 133, 0, 0, 90, 30]
+
+target:
+  class_name: Syringe
+  detected_xy_m: [0.05575, 0.2412]
+
+notes:
+  - Replace this file with measured values for each run.
+  - Do not commit passwords, tokens, or private secrets.
